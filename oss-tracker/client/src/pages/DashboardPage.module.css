@@ -1,0 +1,116 @@
+.page { animation: fadeUp 0.3s ease forwards; }
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-2);
+  font-size: 13px;
+  font-family: var(--font-mono);
+  padding: 48px;
+}
+
+.syncBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  background: var(--green);
+  border: 1px solid rgba(63, 185, 80, 0.35);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 1px 0 rgba(27, 31, 36, 0.1);
+}
+.syncBtn:hover:not(:disabled) {
+  background: var(--green-2);
+  border-color: rgba(63, 185, 80, 0.5);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(46, 160, 67, 0.18);
+}
+.syncBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.chartsRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.chartCard {
+  background: linear-gradient(180deg, rgba(22, 27, 34, 0.98), rgba(13, 17, 23, 0.94));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.chartTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  margin-bottom: 16px;
+  font-family: var(--font-mono);
+  letter-spacing: 0.3px;
+}
+
+.pieRow {
+  display: flex;
+  align-items: center;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.legendDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legendLabel {
+  flex: 1;
+  color: var(--text-2);
+  text-transform: capitalize;
+}
+
+.legendVal {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-3);
+}
+
+.emptyBanner {
+  background: rgba(22, 27, 34, 0.88);
+  border: 1px dashed var(--border-2);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  font-size: 13px;
+  color: var(--text-2);
+  text-align: center;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .chartsRow { grid-template-columns: 1fr; }
+}
